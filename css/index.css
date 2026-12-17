@@ -67,6 +67,19 @@ nav .nav-item a {
     transition: transform 0.3s ease;
 }
 
+.profile-placeholder {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #00aaff, #333);
+    color: white;
+    font-size: 5rem;
+    font-weight: 700;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
 #text-home {
     margin-left: 40px;
     margin-bottom: 12px;
@@ -548,6 +561,12 @@ section h1 {
     #imagem {
         width: 200px;
         height: 200px;
+    }
+
+    .profile-placeholder {
+        width: 200px;
+        height: 200px;
+        font-size: 3.5rem;
     }
     
     #text-home {

@@ -1,0 +1,10 @@
+# Arquivos pessoais mantidos somente localmente
+assets/images/
+assets/documents/
+private/
+
+# Arquivos de sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+
