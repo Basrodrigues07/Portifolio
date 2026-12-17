@@ -198,8 +198,10 @@ section h1 {
 
 .skill-item {
     background: #f8f9fa;
-    padding: 15px;
-    border-radius: 8px;
+    padding: 20px 18px;
+    border-radius: 24px;
+    font-size: 1.15rem;
+    font-weight: 600;
     transition: all 0.3s;
 }
 
