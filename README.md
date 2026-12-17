@@ -20,7 +20,7 @@ Este é o meu portfólio pessoal. Uma vitrine de projetos Full Stack, com foco e
 ## 📞 Contato
 
 - **Email:** basrodrigues007@gmail.com
-- **LinkedIn:** [Bernardo Augusto](https://www.linkedin.com/in/bernardoasr)
+- **LinkedIn:** [Bernardo Rodrigues](https://www.linkedin.com/in/bernardoasr)
 - **Localização:** Belo Horizonte, MG
 
 ## 🌐 Acesso Online
