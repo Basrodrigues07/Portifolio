@@ -40,15 +40,6 @@ function scrollToSection(sectionId) {
     });
 }
 
-function animateSkill(skillItem) {
-    const progress = skillItem.querySelector('.skill-progress');
-    const skill = progress.getAttribute('data-skill');
-    progress.style.width = '0';
-    setTimeout(() => {
-        progress.style.width = skill + '%';
-    }, 100);
-}
-
 const aboutTexts = {
     about: 'Sou estudante de Tecnologia da Informação e busco um estágio na área para aplicar meus conhecimentos em desenvolvimento de sistemas e suporte técnico, enquanto aprendo novas habilidades. Tenho motivação, facilidade para trabalhar em equipe e desejo de contribuir com soluções que tragam valor à empresa.',
     objectives: 'Procuro fazer parte de uma equipe onde possa contribuir com minhas habilidades técnicas e ao mesmo tempo continuar crescendo profissionalmente. Valorizo ambientes colaborativos onde a troca de conhecimento é incentivada e a inovação é parte da cultura. Tenho interesse especial em empresas que investem em tecnologias modernas, metodologias ágeis e que valorizam o desenvolvimento contínuo de seus profissionais.',
@@ -105,7 +96,6 @@ function startTypingSequence() {
                 showTextInstantly('.typing-text-skills', aboutTexts.skills);
                 setupHoverExpansion('.typing-text-skills', aboutTexts.skills);
                 document.querySelector('.skills-grid').style.display = 'grid';
-                document.querySelectorAll('.skill-item').forEach(animateSkill);
             });
         }
         
@@ -117,7 +107,6 @@ function startTypingSequence() {
                 
                 setTimeout(() => {
                     document.querySelector('.skills-grid').style.display = 'grid';
-                    document.querySelectorAll('.skill-item').forEach(animateSkill);
                 }, 100);
             });
         });
